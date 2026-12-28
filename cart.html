@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Sepetim | VANTERO</title>
+
+    <meta name="description"
+        content="VANTERO alışveriş sepetinizi görüntüleyin, ürünlerinizi düzenleyin ve sipariş adımına geçin.">
+
+    <meta name="robots" content="noindex, follow">
+    <meta name="author" content="VANTERO">
+    <meta name="theme-color" content="#111111">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="VANTERO">
+    <meta property="og:title" content="Sepetim | VANTERO">
+    <meta property="og:description" content="VANTERO alışveriş sepetiniz.">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
+</head>
+
+<body>
+
+    <div class="announcement">
+        2.500 TL ve üzeri alışverişlerde ücretsiz kargo
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+
+            <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false"
+                aria-controls="navigation">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <a href="index.html" class="logo">VANTERO</a>
+
+            <nav class="navigation" id="navigation">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="shop.html">Mağaza</a>
+                <a href="index.html#categories">Koleksiyon</a>
+                <a href="index.html#new-arrivals">Yeni Gelenler</a>
+                <a href="index.html#best-sellers">Çok Satanlar</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <button class="icon-btn" id="searchToggle" aria-label="Ara" aria-expanded="false"
+                    aria-controls="searchPanel">
+                    <i data-lucide="search"></i>
+                </button>
+
+                <a href="favorites.html" class="icon-btn" aria-label="Favoriler">
+                    <i data-lucide="heart"></i>
+                    <span class="counter" id="favoriteCount">0</span>
+                </a>
+
+                <a href="cart.html" class="icon-btn" aria-label="Sepet">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="counter" id="cartCount">0</span>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="search-panel" id="searchPanel" hidden>
+            <form class="container search-form" action="shop.html" method="get">
+                <input type="search" name="q" placeholder="Ürün ara..." aria-label="Ürün ara" required>
+                <button type="submit" class="btn btn-dark">Ara</button>
+            </form>
+        </div>
+    </header>
+
+
+
+
+    <main class="cart-page">
+
+        <section class="cart-banner">
+            <div class="container">
+                <span class="cart-eyebrow">YOUR SHOPPING BAG</span>
+                <h1>Sepetim</h1>
+                <p>Tarzına değer katan seçimlerin.</p>
+            </div>
+        </section>
+
+        <section class="cart-section">
+            <div class="container">
+
+                <div class="cart-toolbar">
+                    <p id="cart-total-count" aria-live="polite">
+                        Sepet yükleniyor...
+                    </p>
+
+                    <a href="shop.html" class="cart-continue">
+                        Alışverişe Devam Et
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="cart-layout" id="cart-layout" hidden>
+
+                    <div class="cart-products">
+
+                        <div class="cart-table-heading">
+                            <span>Ürün</span>
+                            <span>Adet</span>
+                            <span>Toplam</span>
+                        </div>
+
+                        <div id="cart-items"></div>
+
+                    </div>
+
+                    <aside class="cart-summary">
+
+                        <h2>Sipariş Özeti</h2>
+
+                        <div class="shipping-progress">
+                            <p id="shipping-message"></p>
+
+                            <div class="shipping-track">
+                                <div id="shipping-fill"></div>
+                            </div>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Ara Toplam</span>
+                            <strong id="cart-subtotal">₺0</strong>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Kargo</span>
+                            <strong id="cart-shipping">₺0</strong>
+                        </div>
+
+                        <div class="summary-total">
+                            <span>Genel Toplam</span>
+                            <strong id="cart-grand-total">₺0</strong>
+                        </div>
+
+                        <p class="cart-tax">
+                            Fiyatlara KDV dahildir.
+                        </p>
+
+                        <a href="checkout.html" class="cart-checkout">
+
+                            Siparişi Tamamla
+                            <i data-lucide="arrow-right"></i>
+
+                        </a>
+
+                        <div class="cart-secure">
+                            <i data-lucide="shield-check"></i>
+                            Güvenli Alışveriş
+                        </div>
+
+                    </aside>
+
+                </div>
+
+                <div class="cart-empty" id="cart-empty" hidden>
+
+                    <div class="cart-empty-icon">
+                        <i data-lucide="shopping-bag"></i>
+                    </div>
+
+                    <h2>Sepetiniz şu anda boş.</h2>
+
+                    <p>
+                        VANTERO koleksiyonlarını keşfedin
+                        ve tarzınızı tamamlayan parçaları seçin.
+                    </p>
+
+                    <a href="shop.html" class="btn btn-dark">
+                        Alışverişe Başla
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">VANTERO</a>
+                    <p>Style Beyond Ordinary.</p>
+                    <p>Zamansız tasarımlar, modern erkekler için.</p>
+                </div>
+
+                <div>
+                    <h3>Keşfet</h3>
+                    <a href="shop.html">Tüm Ürünler</a>
+                    <a href="shop.html?category=classic">Classic</a>
+                    <a href="shop.html?category=casual">Casual</a>
+                    <a href="shop.html?category=streetwear">Streetwear</a>
+                </div>
+
+                <div>
+                    <h3>Alışveriş</h3>
+                    <a href="favorites.html">Favorilerim</a>
+                    <a href="cart.html">Sepetim</a>
+                    <a href="checkout.html">Sipariş</a>
+                </div>
+
+                <div>
+                    <h3>VANTERO</h3>
+                    <p>Modern Erkek Giyim</p>
+                    <p>Ankara, Türkiye</p>
+                    <p>Portfolyo amaçlı demo mağaza.</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 VANTERO. All rights reserved.</p>
+                <p>Designed & Developed by Alper İpekçi</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+
+</html>

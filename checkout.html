@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Sipariş Tamamlama | VANTERO</title>
+
+    <meta name="description"
+        content="VANTERO demo siparişinizi tamamlayın, teslimat bilgilerinizi girin ve sipariş özetinizi görüntüleyin.">
+
+    <meta name="robots" content="noindex, follow">
+    <meta name="author" content="VANTERO">
+    <meta name="theme-color" content="#111111">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="VANTERO">
+    <meta property="og:title" content="Sipariş Tamamlama | VANTERO">
+    <meta property="og:description" content="VANTERO demo sipariş tamamlama sayfası.">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+</head>
+
+<body>
+
+    <div class="announcement">
+        2.500 TL ve üzeri alışverişlerde ücretsiz kargo
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+
+            <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false"
+                aria-controls="navigation">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <a href="index.html" class="logo">VANTERO</a>
+
+            <nav class="navigation" id="navigation">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="shop.html">Mağaza</a>
+                <a href="index.html#categories">Koleksiyon</a>
+                <a href="index.html#new-arrivals">Yeni Gelenler</a>
+                <a href="index.html#best-sellers">Çok Satanlar</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <button class="icon-btn" id="searchToggle" aria-label="Ara" aria-expanded="false"
+                    aria-controls="searchPanel">
+                    <i data-lucide="search"></i>
+                </button>
+
+                <a href="favorites.html" class="icon-btn" aria-label="Favoriler">
+                    <i data-lucide="heart"></i>
+                    <span class="counter" id="favoriteCount">0</span>
+                </a>
+
+                <a href="cart.html" class="icon-btn" aria-label="Sepet">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="counter" id="cartCount">0</span>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="search-panel" id="searchPanel" hidden>
+            <form class="container search-form" action="shop.html" method="get">
+                <input type="search" name="q" placeholder="Ürün ara..." aria-label="Ürün ara" required>
+                <button type="submit" class="btn btn-dark">Ara</button>
+            </form>
+        </div>
+    </header>
+
+
+
+
+
+    <main class="checkout-page">
+
+        <section class="checkout-banner">
+            <div class="container">
+                <span class="checkout-eyebrow">
+                    THE FINAL STEP
+                </span>
+                <h1>Sipariş Tamamlama</h1>
+                <p>Tarzına kavuşmak için son bir adım.</p>
+            </div>
+        </section>
+
+        <section class="checkout-section">
+            <div class="container">
+
+                <div class="checkout-steps">
+                    <a href="cart.html">Sepetim</a>
+                    <i data-lucide="chevron-right"></i>
+                    <span class="active">Teslimat ve Ödeme</span>
+                    <i data-lucide="chevron-right"></i>
+                    <span>Onay</span>
+                </div>
+
+                <div class="checkout-layout" id="checkout-layout" hidden>
+
+                    <form id="checkout-form">
+
+                        <div class="checkout-block">
+
+                            <h2>01. İletişim Bilgileri</h2>
+
+                            <div class="checkout-fields">
+
+                                <div class="checkout-field">
+                                    <label for="first-name">Adınız</label>
+                                    <input type="text" id="first-name" autocomplete="given-name" required>
+                                </div>
+
+                                <div class="checkout-field">
+                                    <label for="last-name">Soyadınız</label>
+                                    <input type="text" id="last-name" autocomplete="family-name" required>
+                                </div>
+
+                                <div class="checkout-field">
+                                    <label for="email">E-posta</label>
+                                    <input type="email" id="email" autocomplete="email" required>
+                                </div>
+
+                                <div class="checkout-field">
+                                    <label for="phone">Telefon</label>
+                                    <input type="tel" id="phone" autocomplete="tel" placeholder="05XX XXX XX XX"
+                                        required>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="checkout-block">
+
+                            <h2>02. Teslimat Adresi</h2>
+
+                            <div class="checkout-fields">
+
+                                <div class="checkout-field">
+                                    <label for="city">İl</label>
+
+                                    <select id="city" name="city" autocomplete="address-level1" required>
+                                        <option value="">İl seçiniz</option>
+                                    </select>
+                                </div>
+
+                                <div class="checkout-field">
+                                    <label for="district">İlçe</label>
+
+                                    <select id="district" name="district" autocomplete="address-level2" required
+                                        disabled>
+                                        <option value="">Önce il seçiniz</option>
+                                    </select>
+                                </div>
+
+                                <div class="checkout-field full-width">
+                                    <label for="address">Açık Adres</label>
+                                    <textarea id="address" rows="4" autocomplete="street-address" required></textarea>
+                                </div>
+
+                                <div class="checkout-field">
+                                    <label for="postal-code">Posta Kodu</label>
+                                    <input type="text" id="postal-code" autocomplete="postal-code" inputmode="numeric"
+                                        pattern="[0-9]{5}" maxlength="5" required>
+                                </div>
+
+                                <div class="checkout-field">
+                                    <label for="country">Ülke</label>
+                                    <input type="text" id="country" value="Türkiye" readonly>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="checkout-block">
+
+                            <h2>03. Ödeme Yöntemi</h2>
+
+                            <label class="checkout-payment">
+
+                                <input type="radio" name="payment" value="demo" checked required>
+
+                                <i data-lucide="credit-card"></i>
+
+                                <span>
+                                    <strong>Demo Ödeme</strong>
+                                    <small>Gerçek ödeme alınmayacaktır.</small>
+                                </span>
+
+                            </label>
+
+                            <div class="checkout-demo-note">
+                                <i data-lucide="info"></i>
+                                <p>
+                                    VANTERO bir portfolyo projesidir.
+                                    Lütfen gerçek kişisel veya ödeme
+                                    bilgilerinizi kullanmayınız.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <label class="checkout-consent">
+                            <input type="checkbox" id="checkout-consent" required>
+                            <span>
+                                Bu işlemin demo amaçlı olduğunu ve gerçek
+                                bir sipariş oluşturmayacağını kabul ediyorum.
+                            </span>
+                        </label>
+
+                    </form>
+
+                    <aside class="checkout-summary">
+
+                        <h2>Sipariş Özeti</h2>
+
+                        <div id="checkout-items"></div>
+
+                        <div class="summary-row">
+                            <span>Ara Toplam</span>
+                            <strong id="checkout-subtotal">₺0</strong>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Kargo</span>
+                            <strong id="checkout-shipping">₺0</strong>
+                        </div>
+
+                        <div class="summary-total">
+                            <span>Genel Toplam</span>
+                            <strong id="checkout-total">₺0</strong>
+                        </div>
+
+                        <p class="cart-tax">
+                            Fiyatlara KDV dahildir.
+                        </p>
+
+                        <button type="submit" form="checkout-form" class="checkout-submit" id="checkout-submit">
+
+                            <i data-lucide="lock-keyhole"></i>
+                            Siparişi Onayla
+
+                        </button>
+
+                        <div class="cart-secure">
+                            <i data-lucide="shield-check"></i>
+                            Güvenli Demo İşlemi
+                        </div>
+
+                        <a href="cart.html" class="checkout-back">
+                            <i data-lucide="arrow-left"></i>
+                            Sepete Geri Dön
+                        </a>
+
+                    </aside>
+
+                </div>
+
+                <div class="checkout-empty" id="checkout-empty" hidden>
+
+                    <div class="checkout-state-icon">
+                        <i data-lucide="shopping-bag"></i>
+                    </div>
+
+                    <h2>Sepetiniz şu anda boş.</h2>
+
+                    <p>Sipariş oluşturmak için ürün seçmelisiniz.</p>
+
+                    <a href="shop.html" class="btn btn-dark">
+                        Koleksiyonu Keşfet
+                    </a>
+
+                </div>
+
+                <div class="checkout-success" id="checkout-success" role="status" hidden>
+
+                    <div class="checkout-state-icon success-icon">
+                        <i data-lucide="check-circle"></i>
+                    </div>
+
+                    <span class="checkout-eyebrow">
+                        THANK YOU FOR YOUR STYLE
+                    </span>
+
+                    <h2>Siparişiniz Alındı!</h2>
+
+                    <p id="checkout-thank-you"></p>
+
+                    <div class="checkout-order-number">
+                        <span>Demo Sipariş Numaranız</span>
+                        <strong id="order-number"></strong>
+                    </div>
+
+                    <p>
+                        Demo siparişiniz başarıyla oluşturuldu.
+                        Herhangi bir ödeme alınmadı.
+                    </p>
+
+                    <a href="index.html" class="btn btn-dark">
+                        Ana Sayfaya Dön
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">VANTERO</a>
+                    <p>Style Beyond Ordinary.</p>
+                    <p>Zamansız tasarımlar, modern erkekler için.</p>
+                </div>
+
+                <div>
+                    <h3>Keşfet</h3>
+                    <a href="shop.html">Tüm Ürünler</a>
+                    <a href="shop.html?category=classic">Classic</a>
+                    <a href="shop.html?category=casual">Casual</a>
+                    <a href="shop.html?category=streetwear">Streetwear</a>
+                </div>
+
+                <div>
+                    <h3>Alışveriş</h3>
+                    <a href="favorites.html">Favorilerim</a>
+                    <a href="cart.html">Sepetim</a>
+                    <a href="checkout.html">Sipariş</a>
+                </div>
+
+                <div>
+                    <h3>VANTERO</h3>
+                    <p>Modern Erkek Giyim</p>
+                    <p>Ankara, Türkiye</p>
+                    <p>Portfolyo amaçlı demo mağaza.</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 VANTERO. All rights reserved.</p>
+                <p>Designed & Developed by Alper İpekçi</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+
+</html>

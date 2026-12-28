@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Mağaza | Premium Erkek Giyim Koleksiyonları | VANTERO</title>
+
+    <meta name="description"
+        content="VANTERO erkek giyim mağazasında Classic, Casual ve Streetwear koleksiyonlarını keşfedin. Gömlek, pantolon, triko, ceket ve daha fazlası.">
+
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="VANTERO">
+    <meta name="theme-color" content="#111111">
+
+    <!-- CANONICAL URL -->
+    <link rel="canonical" href="https://vantero.alperipekci.workers.dev/shop">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="VANTERO">
+    <meta property="og:title" content="VANTERO | Premium Erkek Giyim Koleksiyonları">
+    <meta property="og:description"
+        content="Classic, Casual ve Streetwear koleksiyonlarıyla tarzınızı yeniden tanımlayın.">
+
+    <meta property="og:url" content="https://vantero.alperipekci.workers.dev/shop">
+    <meta property="og:image" content="https://vantero.alperipekci.workers.dev/images/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="VANTERO - Style Beyond Ordinary">
+
+    <!-- TWITTER / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="VANTERO | Premium Erkek Giyim Koleksiyonları">
+    <meta name="twitter:description" content="Zamansız erkek giyim koleksiyonlarını keşfedin.">
+
+    <meta name="twitter:image" content="https://vantero.alperipekci.workers.dev/images/og-image.jpg">
+    <meta name="twitter:image:alt" content="VANTERO - Style Beyond Ordinary">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/shop.js" defer></script>
+</head>
+
+<body>
+
+    <div class="announcement">
+        2.500 TL ve üzeri alışverişlerde ücretsiz kargo
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+
+            <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false"
+                aria-controls="navigation">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <a href="index.html" class="logo">VANTERO</a>
+
+            <nav class="navigation" id="navigation">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="shop.html" class="active" aria-current="page">Mağaza</a>
+                <a href="index.html#categories">Koleksiyon</a>
+                <a href="index.html#new-arrivals">Yeni Gelenler</a>
+                <a href="index.html#best-sellers">Çok Satanlar</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <button class="icon-btn" id="searchToggle" aria-label="Ara" aria-expanded="false"
+                    aria-controls="searchPanel">
+                    <i data-lucide="search"></i>
+                </button>
+
+                <a href="favorites.html" class="icon-btn" aria-label="Favoriler">
+                    <i data-lucide="heart"></i>
+                    <span class="counter" id="favoriteCount">0</span>
+                </a>
+
+                <a href="cart.html" class="icon-btn" aria-label="Sepet">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="counter" id="cartCount">0</span>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="search-panel" id="searchPanel" hidden>
+            <form class="container search-form" action="shop.html" method="get">
+                <input type="search" name="q" placeholder="Ürün ara..." aria-label="Ürün ara" required>
+                <button type="submit" class="btn btn-dark">Ara</button>
+            </form>
+        </div>
+    </header>
+
+
+    <main class="shop-page">
+
+        <section class="shop-banner">
+            <div class="container">
+                <span class="shop-eyebrow">VANTERO COLLECTION</span>
+                <h1>Mağaza</h1>
+                <p>Tarzını yansıtan zamansız parçaları keşfet.</p>
+            </div>
+        </section>
+
+        <section class="shop-section">
+            <div class="container">
+
+                <div class="shop-toolbar">
+
+                    <div class="shop-filters">
+                        <button class="filter-btn active" data-category="all">
+                            Tümü
+                        </button>
+                        <button class="filter-btn" data-category="classic">
+                            Classic
+                        </button>
+                        <button class="filter-btn" data-category="casual">
+                            Casual
+                        </button>
+                        <button class="filter-btn" data-category="streetwear">
+                            Streetwear
+                        </button>
+                    </div>
+
+                    <div class="shop-controls">
+                        <input type="search" id="shop-search" placeholder="Ürün ara..." aria-label="Ürün ara">
+
+                        <select id="shop-sort" aria-label="Ürünleri sırala">
+                            <option value="default">Önerilen</option>
+                            <option value="new">Yeni Gelenler</option>
+                            <option value="bestseller">Çok Satanlar</option>
+                            <option value="price-asc">En Düşük Fiyat</option>
+                            <option value="price-desc">En Yüksek Fiyat</option>
+                            <option value="name">İsme Göre</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="shop-results">
+                    <p id="product-count" aria-live="polite">Ürünler yükleniyor...</p>
+                </div>
+
+                <div class="product-grid" id="shop-products"></div>
+
+                <div class="shop-empty" id="shop-empty" hidden>
+                    <h2>Ürün bulunamadı.</h2>
+                    <p>Farklı bir kategori veya arama deneyin.</p>
+                    <button id="reset-filters" type="button">
+                        Filtreleri Temizle
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">VANTERO</a>
+                    <p>Style Beyond Ordinary.</p>
+                    <p>Zamansız tasarımlar, modern erkekler için.</p>
+                </div>
+
+                <div>
+                    <h3>Keşfet</h3>
+                    <a href="shop.html">Tüm Ürünler</a>
+                    <a href="shop.html?category=classic">Classic</a>
+                    <a href="shop.html?category=casual">Casual</a>
+                    <a href="shop.html?category=streetwear">Streetwear</a>
+                </div>
+
+                <div>
+                    <h3>Alışveriş</h3>
+                    <a href="favorites.html">Favorilerim</a>
+                    <a href="cart.html">Sepetim</a>
+                    <a href="checkout.html">Sipariş</a>
+                </div>
+
+                <div>
+                    <h3>VANTERO</h3>
+                    <p>Modern Erkek Giyim</p>
+                    <p>Ankara, Türkiye</p>
+                    <p>Portfolyo amaçlı demo mağaza.</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 VANTERO. All rights reserved.</p>
+                <p>Designed & Developed by Alper İpekçi</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+
+</html>

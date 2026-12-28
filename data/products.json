@@ -1,0 +1,98 @@
+[
+    {
+        "id": "vnt-001",
+        "name": "Premium Oxford Gömlek",
+        "category": "classic",
+        "price": 1499,
+        "image": "images/oxford-shirt.webp",
+        "sizes": ["S", "M", "L", "XL", "XXL"],
+        "color": "Siyah",
+        "description": "Zamansız tasarıma sahip premium Oxford gömlek.",
+        "isNew": true,
+        "isBestSeller": false
+    },
+    {
+        "id": "vnt-002",
+        "name": "Slim Fit Pantolon",
+        "category": "classic",
+        "price": 1899,
+        "image": "images/slim-pants.webp",
+        "sizes": ["30", "32", "34", "36", "38"],
+        "color": "Bej",
+        "description": "Modern kesimiyle şık ve konforlu pantolon.",
+        "isNew": true,
+        "isBestSeller": false
+    },
+    {
+        "id": "vnt-003",
+        "name": "Triko Polo",
+        "category": "casual",
+        "price": 1299,
+        "image": "images/knit-polo.webp",
+        "sizes": ["S", "M", "L", "XL"],
+        "color": "Krem",
+        "description": "Yumuşak dokulu, zarif triko polo.",
+        "isNew": true,
+        "isBestSeller": false
+    },
+    {
+        "id": "vnt-004",
+        "name": "Oversize Bomber Ceket",
+        "category": "streetwear",
+        "price": 2799,
+        "image": "images/bomber-jacket.webp",
+        "sizes": ["S", "M", "L", "XL"],
+        "color": "Siyah",
+        "description": "Modern sokak stilini yansıtan bomber ceket.",
+        "isNew": true,
+        "isBestSeller": false
+    },
+    {
+        "id": "vnt-005",
+        "name": "Premium Kaşe Kaban",
+        "category": "classic",
+        "price": 4499,
+        "image": "images/wool-coat.webp",
+        "sizes": ["S", "M", "L", "XL", "XXL"],
+        "color": "Antrasit",
+        "description": "Soğuk günler için zamansız kaşe kaban.",
+        "isNew": false,
+        "isBestSeller": true
+    },
+    {
+        "id": "vnt-006",
+        "name": "Basic Oversize Tişört",
+        "category": "streetwear",
+        "price": 799,
+        "image": "images/oversize-tshirt.webp",
+        "sizes": ["S", "M", "L", "XL"],
+        "color": "Beyaz",
+        "description": "Rahat kesimli günlük oversize tişört.",
+        "isNew": false,
+        "isBestSeller": true
+    },
+    {
+        "id": "vnt-007",
+        "name": "Comfort Fit Jean",
+        "category": "casual",
+        "price": 1699,
+        "image": "images/comfort-jeans.webp",
+        "sizes": ["30", "32", "34", "36", "38"],
+        "color": "Mavi",
+        "description": "Günlük kullanıma uygun rahat kesim jean.",
+        "isNew": false,
+        "isBestSeller": true
+    },
+    {
+        "id": "vnt-008",
+        "name": "Premium Triko Kazak",
+        "category": "casual",
+        "price": 1599,
+        "image": "images/knit-sweater.webp",
+        "sizes": ["S", "M", "L", "XL"],
+        "color": "Kahverengi",
+        "description": "Minimal tasarımlı, yumuşak dokulu triko kazak.",
+        "isNew": false,
+        "isBestSeller": true
+    }
+]
